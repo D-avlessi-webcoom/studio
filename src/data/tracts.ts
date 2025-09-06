@@ -36,11 +36,40 @@ Ce nouveau départ offre le pardon pour les erreurs passées, la force pour les 
     title: "Tu n'es pas seul",
     icon: Users,
     summary: "Peu importe ce que vous traversez, découvrez que vous n'êtes jamais vraiment seul.",
-    content: `La vie peut parfois ressembler à une navigation dans l'obscurité, pleine d'incertitude et de confusion. Dans ces moments, nous aspirons à une lumière pour guider notre chemin, pour apporter la clarté et offrir l'espoir. Il y a une lumière qui brille dans les ténèbres, et les ténèbres ne l'ont point reçue.
+    content: `Mon cher ami, ma chère amie,
+Tu n’es pas seul dans tes souffrances, Jésus est passé par là avant toi, et Il l’a fait par amour pour toi.
 
-Jésus a déclaré dans Jean 8:12 : "Je suis la lumière du monde. Celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie." Ce n'est pas seulement une métaphore poétique ; c'est une vérité profonde. Il offre une direction pour nos décisions, la paix pour nos angoisses et une perspective éternelle qui change tout.
+### L’homme face à la solitude et aux épreuves
+Mais alors que la peur en Lui avait transformé Sa sueur en gouttes de sang, Jésus se tint encore pour une dernière fois debout pour aller se donner en sacrifice pour toi. Comme un agneau que l'on amène à l'abattoir, Il n'a pas ouvert la bouche.
+Sur cette croix, Jésus mourrait ta mort à ta place, et échangeait ta vie contre la Sienne, parce que de toi-même et avec toutes tes bonnes œuvres, tu ne pouvais plus détourner Dieu de mettre une fin à notre monde au jour voulu.
+Si tu ressens au fond de ton cœur que quelque chose doit être corrigé dans ton attitude envers Dieu, s'il te plaît ne cherche pas à l'étouffer.
+Jésus a dit « je suis le chemin, la vérité et la vie, nul ne vient au père que par moi. »
 
-Suivre cette lumière signifie se détourner des ombres de la peur, du doute et du péché, et entrer dans l'éclat de Sa vérité et de Son amour. Laissez la Lumière du Monde illuminer votre cœur et votre esprit, vous guidant vers une vie de but et de paix.`
+### L’origine de la rupture entre Dieu et l’homme
+C'était pour toi qu'll faisait tout cela, parce qu'Il savait que notre monde ne pouvait plus offrir la paix, le repos et l'assurance, depuis le jour où l'homme se révolta contre Dieu au jardin d'Éden. Dieu avait créé l'homme avec un but: Celui de vivre selon Sa volonté et pour accomplir Ses desseins. Mais déjà là au jardin, l'homme s'est détourné de Lui et son cœur s'est rempli de l'orgueil de vouloir être lui-même son propre Dieu et faire ses choix de manière indépendante.
+Notre monde a été déchu depuis lors et Dieu a arrêté un jour où il serait complètement détruit, pour construire un nouveau monde, où tous ceux qui pratiquent le péché ne trouveront pas de place. Il ne s'agit pas d'avoir une moralité pour échapper à la destruction, car le cœur de l'homme est basiquement penché vers le péché.
+Mais dans Son amour pour les hommes, parce que Dieu a tant aimé le monde, IL A ENVOYÉ JÉSUS pour nous donner une chance d'échapper à Son jugement.
+L’homme est incapable par lui-même d’atteindre la sainteté de Dieu.
+
+### La solution
+Il y a quatre choses que tu dois considérer sérieusement et qui doivent déterminer tes actions, si tu veux que Dieu te pardonne et te donne la vie éternelle.
+
+**ADMETS** - que tu es un pécheur par nature et par habitude et que par ton effort personnel, tu n’as aucun espoir d’être sauvé. Dis à Dieu que tu as personnellement péché contre Lui, en pensées, en paroles et en actes. Dans une prière sincère, confesse-Lui tous tes péchés l’un après l’autre. Ensuite, tourne une fois pour toutes le dos à tes mauvaises voies, et abandonne-les.
+
+**CROIS** - que JÉSUS-CHRIST, qui est le Fils de Dieu, est l’unique Chemin, l’unique Vérité et l’unique Vie. Et la Bible dit : « Car il y a un seul Dieu et aussi un seul médiateur entre Dieu et les hommes, Jésus-Christ homme, qui s’est donné lui-même en rançon pour tous » (1 Timothée 2 :5-6). Si tu le crois, cherches à le recevoir.
+
+**CONSIDÈRE** - le prix à payer pour Le suivre Jésus a dit que tous ceux qui veulent Le suivre doivent renoncer à eux-mêmes. Cette renonciation implique : la renonciation aux intérêts égoïstes, qu’ils soient financiers, sociaux ou autres.
+
+**FAIRE QUELQUE CHOSE !** Invite JÉSUS à entrer dans ton cœur et dans ta vie. Il dit : « Voici je me tiens à la porte et je frappe. »
+
+### Les étapes pour recevoir le salut
+Ne voudrais-tu pas faire une prière comme la suivante, ou bien une autre, selon l’inspiration du Saint-Esprit ?
+
+« Seigneur Jésus, je suis un pécheur misérable et perdu. J’ai péché en pensées, en paroles et en actions. Pardonne-moi tous mes péchés et purifie-moi. Reçois-moi, Ô Sauveur, et fais de moi un enfant de Dieu. Viens dans mon cœur maintenant même et donne-moi la vie éternelle. Je Te suivrai à n’importe quel prix, comptant sur Ton Saint-Esprit pour me donner la force dont j’ai besoin. »
+
+Si tu as fait cette prière sincèrement, alors Jésus t’a pardonné et a fait de toi, à l’instant même, un enfant de Dieu. Il a effacé et oublié tous tes péchés, et tu es devant Lui maintenant comme si tu n’avais jamais péché (Hébreux 10 :16-17).
+
+Réjouis-toi dans ta nouvelle situation devant Dieu. Remercie Le pour Son amour, Son pardon, Son salut merveilleux, etc.`
   },
   {
     slug: 'croitre-dans-ta-nouvelle-vie',
