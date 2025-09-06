@@ -7,8 +7,8 @@ import { Button } from '@/components/ui/button';
 export default function Home() {
   return (
     <div className="bg-background">
-      <section className="container mx-auto px-4 py-20 text-center">
-        <h1 className="font-headline text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
+      <section className="container mx-auto px-4 py-12 sm:py-16 md:py-20 text-center">
+        <h1 className="font-headline text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl">
           Rafraîchissement Spirituel pour la Zone C
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
@@ -16,7 +16,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section className="container mx-auto px-4 pb-24">
+      <section className="container mx-auto px-4 pb-16 sm:pb-20 md:pb-24">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {tracts.map((tract) => (
             <Link href={`/tracts/${tract.slug}`} key={tract.slug} className="group block">
