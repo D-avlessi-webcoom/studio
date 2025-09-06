@@ -47,12 +47,45 @@ Suivre cette lumière signifie se détourner des ombres de la peur, du doute et 
     title: 'Bienvenue dans le royaume',
     icon: BookOpenCheck,
     summary: 'Comprenez ce que signifie entrer dans le Royaume de Dieu et commencer une nouvelle vie.',
-    content: `Qu'est-ce que l'"Évangile" ? Le mot lui-même signifie "bonne nouvelle". C'est le message central du christianisme, une histoire d'espoir, de rédemption et de relation qui a transformé d'innombrables vies à travers l'histoire. C'est un message pour vous, là où vous êtes.
+    content: `Mon cher ami, ma chère amie,
+Je suis très heureux que tu aies reçu Jésus-Christ comme ton Sauveur. C’est la meilleure décision de ta vie. Le Père, le Fils, le Saint-Esprit et les anges se réjouissent avec toi. Mais pour grandir dans cette nouvelle vie, voici sept choses importantes :
 
-La bonne nouvelle commence par une vérité simple : Dieu vous aime et vous a créé pour une relation avec Lui. Cependant, notre péché - notre choix de suivre notre propre voie - nous a séparés de Dieu. La conséquence du péché est la mort spirituelle. Mais l'histoire ne s'arrête pas là.
+### L'assurance de ton Salut
+Quand tu as confessé tes péchés et invité Jésus-Christ dans ta vie, Il t’a immédiatement pardonné : « Je ne me souviendrai plus de leurs péchés, ni de leurs fautes » (Hébreux 10:17).
+Tous tes péchés sont effacés. Tu es devenu enfant de Dieu : « À tous ceux qui l’ont reçue... Elle a donné le pouvoir de devenir enfants de Dieu » (Jean 1:12).
+Ne te base pas sur tes sentiments, mais sur les promesses de Dieu : « Dieu n’est pas un homme pour mentir... » (Nombres 23:19). Si tu tombes encore, confesse immédiatement tes fautes : « Si nous confessons nos péchés, Il est fidèle et juste pour nous les pardonner » (1 Jean 1:9).
 
-À cause de son grand amour, Dieu a envoyé son Fils, Jésus-Christ, pour vivre une vie parfaite et mourir sur la croix à notre place. Il a pris la punition pour notre péché. Trois jours plus tard, il est ressuscité des morts, prouvant sa victoire sur le péché et la mort.
+### La Prière
+Prier, c’est parler à ton Père céleste. Parle-Lui souvent :
+- Remercie-Le pour Ses bénédictions.
+- Confesse tes fautes.
+- Présente-Lui tes besoins.
+- Prie pour ta famille, tes amis, et les perdus.
+Jésus promet : « Demandez et vous recevrez, afin que votre joie soit parfaite » (Jean 16:24).
 
-Romains 10:9 dit : "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé." En acceptant ce don du salut, vous pouvez obtenir le pardon de vos péchés et commencer une nouvelle vie éternelle en relation avec Dieu. C'est la bonne nouvelle.`
+### La Parole de Dieu
+La Bible est ta nourriture spirituelle. Lis-la chaque jour et obéis-y : « Si vous m’aimez, gardez mes commandements » (Jean 14:15).
+Commence par l’Évangile de Jean. Sans la Parole de Dieu, tu ne pourras pas grandir.
+
+### Le Baptême
+Obéis à Jésus en te faisant baptiser dès que possible : « Celui qui croira et qui sera baptisé sera sauvé » (Marc 16:16).
+Le baptême est ton engagement public envers Dieu.
+
+### La Communion Fraternelle
+Ne reste pas seul. Rejoins d’autres chrétiens pour prier, adorer, et être enseigné :
+« Ils persévéraient dans l’enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain, et dans les prières » (Actes 2:42).
+Ne participe pas à des cultes où Jésus n’est pas Seigneur (2 Corinthiens 6:14-18).
+
+### Le témoignage
+Puisque tu as reçu l’amour et le pardon de Dieu, partage-les ! Dis autour de toi ce que Jésus a fait pour toi et peut faire pour eux. Prie pour que d’autres viennent à Lui grâce à ton témoignage.
+
+### La présence du Saint Esprit
+Quand tu as reçu Christ, le Saint-Esprit est venu habiter en toi :
+« Ne savez-vous pas que vous êtes le temple de Dieu ? » (1 Corinthiens 3:16).
+Il te donne la force de vaincre le péché, d’aimer Dieu et d’obéir. Demande-Lui chaque jour de te remplir et de produire en toi Son fruit :
+« Le fruit de l’Esprit, c’est l’amour, la joie, la paix... » (Galates 5:22-23).
+
+Marche chaque jour avec Jésus. Confie-Lui tout, obéis-Lui et annonce-Le aux autres.
+Je prie pour toi.`
   }
 ];
