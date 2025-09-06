@@ -1,28 +1,21 @@
-import { QrCode, Mail, Globe } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 
 export default function Footer() {
   return (
     <footer className="bg-secondary text-secondary-foreground mt-16">
       <div className="container mx-auto py-12 px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
-          <div className="flex flex-col items-center md:items-start">
-            <h3 className="font-bold text-lg mb-2">Contactez-nous</h3>
-            <a href="mailto:contact@lazone-c.com" className="flex items-center gap-2 hover:text-primary transition-colors">
-              <Mail className="w-4 h-4" />
-              <span>contact@lazone-c.com</span>
-            </a>
-          </div>
-          <div className="flex flex-col items-center md:items-start">
-            <h3 className="font-bold text-lg mb-2">Suivez-nous</h3>
-            <a href="https://www.lazone-c.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
-              <Globe className="w-4 h-4" />
-              <span>www.lazone-c.com</span>
-            </a>
-          </div>
-          <div className="flex flex-col items-center md:items-start">
-             <h3 className="font-bold text-lg mb-2">Scannez-moi</h3>
-            <div className="w-24 h-24 bg-white p-1 rounded-md flex items-center justify-center">
-              <QrCode className="w-20 h-20 text-secondary" />
+        <div className="flex justify-center text-center">
+          <div className="flex flex-col items-center">
+            <h3 className="font-bold text-lg mb-4">Contactez-nous</h3>
+            <div className="flex flex-col gap-2">
+              <a href="mailto:contact@lazone-c.com" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <Mail className="w-4 h-4" />
+                <span>contact@lazone-c.com</span>
+              </a>
+              <a href="tel:+2290157572439" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <Phone className="w-4 h-4" />
+                <span>+229 015 757 2439</span>
+              </a>
             </div>
           </div>
         </div>
