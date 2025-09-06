@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <div className="bg-background">
       <section className="container mx-auto px-4 py-20 text-center">
-        <h1 className="font-headline text-5xl font-extrabold tracking-tight md:text-6xl lg:text-7xl">
+        <h1 className="font-headline text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
           Rafraîchissement Spirituel pour la Zone C
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
