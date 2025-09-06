@@ -6,8 +6,8 @@ import { Toaster } from '@/components/ui/toaster';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'Centre Spirituel Zone C',
-  description: 'Traités évangéliques pour le festival chrétien Zone C.',
+  title: 'Zone C',
+  description: 'Traités évangéliques pour le festival Zone C.',
 };
 
 export default function RootLayout({

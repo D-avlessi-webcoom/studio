@@ -14,13 +14,13 @@ export default function Footer() {
               </a>
               <a href="tel:+2290157572439" className="flex items-center gap-2 hover:text-primary transition-colors">
                 <Phone className="w-4 h-4" />
-                <span>+229 015 757 2439</span>
+                <span>+2290157572439</span>
               </a>
             </div>
           </div>
         </div>
         <div className="text-center text-sm text-muted-foreground mt-12 border-t border-secondary-foreground/10 pt-8">
-          &copy; {new Date().getFullYear()} Centre Spirituel Zone C. Tous droits réservés.
+          &copy; {new Date().getFullYear()} Zone C. Tous droits réservés.
         </div>
       </div>
     </footer>

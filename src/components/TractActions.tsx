@@ -40,7 +40,7 @@ export default function TractActions({ title, content }: TractActionsProps) {
   const handleShare = async () => {
     const shareData = {
       title: `Zone C: ${title}`,
-      text: `Lisez ce message encourageant du Centre Spirituel Zone C: "${title}"`,
+      text: `Lisez ce message encourageant de Zone C: "${title}"`,
       url: window.location.href,
     };
     if (navigator.share && navigator.canShare(shareData)) {
