@@ -14,11 +14,45 @@ export const tracts: Tract[] = [
     title: 'Dieu, le sexe et toi',
     icon: HeartHandshake,
     summary: "Découvrez une perspective biblique sur la sexualité et l'intimité.",
-    content: `Dans un monde où l'amour est souvent conditionnel, découvrez un amour pur, infini et donné gratuitement. C'est un amour qui vous voit tel que vous êtes et vous embrasse sans réserve. C'est un amour divin, une promesse d'acceptation et de grâce.
-    
-Jean 3:16 dit : "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle." C'est la pierre angulaire d'un amour qui transcende la compréhension humaine. Il n'est ni mérité, ni gagné ; c'est un don.
-    
-Ce traité vous invite à explorer les profondeurs de cet amour inconditionnel. C'est un amour qui guérit, restaure et donne un nouveau but. Ouvrez votre cœur à la possibilité d'être pleinement connu et pleinement aimé, tel que vous êtes. Laissez cette vérité transformer votre vie de l'intérieur.`
+    content: `Mon cher ami, ma chère amie,
+Sais-tu que Dieu t’a créé(e) avec un plan merveilleux pour ta vie, y compris ta sexualité ? Le sexe n’est pas mauvais. C’est un don de Dieu, créé pour ton bien et non pour ta destruction.
+
+Mais parce qu’Il est le Créateur, Dieu connaît les conditions dans lesquelles ce don doit être utilisé pour apporter une joie véritable et durable. Ces conditions sont révélées dans Sa Parole : la Bible.
+
+**Le plan de Dieu pour le sexe**
+
+Dieu dit : « L’homme quittera son père et sa mère, s’attachera à sa femme et les deux deviendront une seule chair » (Genèse 2:24).
+
+Cela signifie que les relations sexuelles sont bénies par Dieu uniquement dans le cadre du mariage entre un homme et une femme. Toute autre relation, même si elle paraît agréable au début, conduit à la douleur et à la destruction.
+
+**Les relations que Dieu n’approuve pas**
+
+La fornication : relations sexuelles avant le mariage.
+L’adultère : relations sexuelles avec quelqu’un qui n’est pas son conjoint.
+L’homosexualité : relations entre personnes de même sexe.
+La masturbation : recherche de plaisir sexuel sur soi-même.
+
+Même les pensées impures, les films ou lectures immorales, les caresses et flirts qui excitent les désirs interdits, sont condamnés par Dieu : « Quiconque regarde une femme pour la convoiter a déjà commis un adultère avec elle dans son cœur » (Matthieu 5:28).
+
+**Les conséquences du péché sexuel**
+
+L’avance du salaire : grossesses non désirées, avortements, maladies sexuellement transmissibles, foyers détruits, culpabilité et souffrance.
+
+Le salaire complet : au jour du jugement, ceux qui auront rejeté la voie de Dieu seront séparés de Lui pour l’éternité dans l’étang de feu (Apocalypse 21:8).
+
+**Mais il y a une Bonne Nouvelle !**
+
+Bien que nous ayons tous péché, Dieu nous aime. Il a donné son Fils Jésus-Christ pour nous sauver : « Car Dieu a tant aimé le monde qu’il a donné son Fils unique, afin que quiconque croit en Lui ne périsse pas mais qu’il ait la vie éternelle » (Jean 3:16).
+
+À la croix, Jésus a porté ton péché, y compris tes fautes sexuelles. Il est mort à ta place, et Il est ressuscité pour te donner une nouvelle vie. En Lui, tu peux être pardonné(e), guéri(e), restauré(e), et devenir une nouvelle créature (2 Corinthiens 5:17).
+
+**Que faire maintenant ?**
+
+Si tu veux être pardonné(e) et recevoir Jésus-Christ comme ton Sauveur, tu peux prier ainsi :
+
+« Seigneur Dieu, j’ai péché dans mes pensées, mes paroles et mes actes. Je crois que Jésus est mort pour moi et qu’Il est ressuscité. Pardonne moi, lave moi et fais de moi Ton enfant. Remplis moi de Ton Esprit afin que je Te suive jusqu’à la fin. Merci Seigneur. Amen. »
+
+Si tu as prié sincèrement, Dieu t’a pardonné(e). Tu es Son enfant. Romps avec tes anciennes pratiques (fornication, adultère, masturbation, immoralité) et suis Jésus de tout ton cœur. Il est capable de guérir ton passé, restaurer ta vie et te donner la vie éternelle.`
   },
   {
     slug: 'dieu-largent-et-toi',
