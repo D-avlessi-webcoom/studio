@@ -11,15 +11,15 @@ export default function Header() {
             <Church className="h-5 w-5 text-primary" />
           </div>
           <span className="font-headline text-lg font-semibold tracking-wide">
-            Zone C Spiritual Hub
+            Centre Spirituel Zone C
           </span>
         </Link>
         <nav className="flex items-center gap-2">
           <Button variant="ghost" asChild>
-            <Link href="/">Tracts</Link>
+            <Link href="/">Traités</Link>
           </Button>
           <Button variant="ghost" asChild>
-            <Link href="/about">About</Link>
+            <Link href="/about">À Propos</Link>
           </Button>
         </nav>
       </div>

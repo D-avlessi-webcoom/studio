@@ -5,8 +5,8 @@ import Header from '@/components/layout/Header';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Zone C Spiritual Hub',
-  description: 'Evangelical tracts for the Zone C Christian festival.',
+  title: 'Centre Spirituel Zone C',
+  description: 'Traités évangéliques pour le festival chrétien Zone C.',
 };
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="fr" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

@@ -11,48 +11,48 @@ export interface Tract {
 export const tracts: Tract[] = [
   {
     slug: 'unconditional-love',
-    title: 'Unconditional Love',
+    title: 'Amour Inconditionnel',
     icon: Heart,
-    summary: 'Experience the boundless and unconditional love that awaits you.',
-    content: `In a world where love often comes with conditions, discover a love that is pure, unending, and freely given. This is a love that sees you for who you are and embraces you without reservation. It is a divine love, a promise of acceptance and grace.
+    summary: 'Découvrez l\'amour infini et inconditionnel qui vous attend.',
+    content: `Dans un monde où l'amour est souvent conditionnel, découvrez un amour pur, infini et donné gratuitement. C'est un amour qui vous voit tel que vous êtes et vous embrasse sans réserve. C'est un amour divin, une promesse d'acceptation et de grâce.
     
-John 3:16 says, "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life." This is the cornerstone of a love that transcends human understanding. It's not earned or deserved; it is a gift.
+Jean 3:16 dit : "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle." C'est la pierre angulaire d'un amour qui transcende la compréhension humaine. Il n'est ni mérité, ni gagné ; c'est un don.
     
-This tract invites you to explore the depths of this unconditional love. It's a love that heals, restores, and gives new purpose. Open your heart to the possibility of being fully known and fully loved, just as you are. Let this truth transform your life from the inside out.`
+Ce traité vous invite à explorer les profondeurs de cet amour inconditionnel. C'est un amour qui guérit, restaure et donne un nouveau but. Ouvrez votre cœur à la possibilité d'être pleinement connu et pleinement aimé, tel que vous êtes. Laissez cette vérité transformer votre vie de l'intérieur.`
   },
   {
     slug: 'a-new-beginning',
-    title: 'A New Beginning',
+    title: 'Un Nouveau Départ',
     icon: Sunrise,
-    summary: 'Every sunrise brings a new opportunity. Discover your new beginning today.',
-    content: `Are you searching for a fresh start? A chance to leave the past behind and step into a brighter future? The good news is that a new beginning is not just a hopeful wish; it is a promise available to everyone, no matter your past.
+    summary: 'Chaque lever de soleil apporte une nouvelle opportunité. Découvrez votre nouveau départ aujourd\'hui.',
+    content: `Cherchez-vous un nouveau départ ? Une chance de laisser le passé derrière vous et d'entrer dans un avenir plus lumineux ? La bonne nouvelle est qu'un nouveau départ n'est pas seulement un vœu pieux ; c'est une promesse accessible à tous, peu importe votre passé.
 
-The Bible speaks of this transformation in 2 Corinthians 5:17: "Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!" This isn't about trying harder to be a better person; it's about being made new from the inside.
+La Bible parle de cette transformation dans 2 Corinthiens 5:17 : "Si quelqu'un est en Christ, il est une nouvelle création. Les choses anciennes sont passées ; voici, toutes choses sont devenues nouvelles." Il ne s'agit pas de s'efforcer d'être une meilleure personne, mais d'être renouvelé de l'intérieur.
 
-This new beginning offers forgiveness for past mistakes, strength for today's challenges, and a secure hope for the future. It's an invitation to a relationship with the One who created you and has a plan for your life. Embrace the opportunity for renewal and see how your life can be changed forever.`
+Ce nouveau départ offre le pardon pour les erreurs passées, la force pour les défis d'aujourd'hui et un espoir sûr pour l'avenir. C'est une invitation à une relation avec Celui qui vous a créé et qui a un plan pour votre vie. Saisissez l'opportunité de ce renouveau et voyez comment votre vie peut être changée pour toujours.`
   },
   {
     slug: 'the-light-of-the-world',
-    title: 'The Light of the World',
+    title: 'La Lumière du Monde',
     icon: Lightbulb,
-    summary: 'Feeling lost in the darkness? Find the light that illuminates the path forward.',
-    content: `Life can sometimes feel like navigating through darkness, full of uncertainty and confusion. In these moments, we long for a light to guide our way, to bring clarity, and to offer hope. There is a light that shines in the darkness, and the darkness cannot overcome it.
+    summary: 'Vous vous sentez perdu dans l\'obscurité ? Trouvez la lumière qui éclaire le chemin.',
+    content: `La vie peut parfois ressembler à une navigation dans l'obscurité, pleine d'incertitude et de confusion. Dans ces moments, nous aspirons à une lumière pour guider notre chemin, pour apporter la clarté et offrir l'espoir. Il y a une lumière qui brille dans les ténèbres, et les ténèbres ne l'ont point reçue.
 
-Jesus declared in John 8:12, "I am the light of the world. Whoever follows me will never walk in darkness, but will have the light of life." This is not just a poetic metaphor; it is a profound truth. He offers guidance for our decisions, peace for our anxieties, and an eternal perspective that changes everything.
+Jésus a déclaré dans Jean 8:12 : "Je suis la lumière du monde. Celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie." Ce n'est pas seulement une métaphore poétique ; c'est une vérité profonde. Il offre une direction pour nos décisions, la paix pour nos angoisses et une perspective éternelle qui change tout.
 
-Following this light means turning away from the shadows of fear, doubt, and sin, and stepping into the brilliance of His truth and love. Let the Light of the World illuminate your heart and mind, guiding you into a life of purpose and peace.`
+Suivre cette lumière signifie se détourner des ombres de la peur, du doute et du péché, et entrer dans l'éclat de Sa vérité et de Son amour. Laissez la Lumière du Monde illuminer votre cœur et votre esprit, vous guidant vers une vie de but et de paix.`
   },
   {
     slug: 'the-good-news',
-    title: 'The Good News',
+    title: 'La Bonne Nouvelle',
     icon: BookOpenCheck,
-    summary: 'Explore the simple, powerful message of the Gospel and what it means for you.',
-    content: `What is the "Gospel"? The word itself means "good news." It's the central message of Christianity, a story of hope, redemption, and relationship that has transformed countless lives throughout history. It is a message for you, right where you are.
+    summary: 'Explorez le message simple et puissant de l\'Évangile et ce qu\'il signifie pour vous.',
+    content: `Qu'est-ce que l'"Évangile" ? Le mot lui-même signifie "bonne nouvelle". C'est le message central du christianisme, une histoire d'espoir, de rédemption et de relation qui a transformé d'innombrables vies à travers l'histoire. C'est un message pour vous, là où vous êtes.
 
-The good news starts with a simple truth: God loves you and created you for a relationship with Him. However, our sin—our choice to go our own way—has separated us from God. The consequence of sin is spiritual death. But the story doesn't end there.
+La bonne nouvelle commence par une vérité simple : Dieu vous aime et vous a créé pour une relation avec Lui. Cependant, notre péché - notre choix de suivre notre propre voie - nous a séparés de Dieu. La conséquence du péché est la mort spirituelle. Mais l'histoire ne s'arrête pas là.
 
-Because of His great love, God sent His Son, Jesus Christ, to live a perfect life and die on the cross in our place. He took the punishment for our sin. Three days later, He rose from the dead, proving His victory over sin and death.
+À cause de son grand amour, Dieu a envoyé son Fils, Jésus-Christ, pour vivre une vie parfaite et mourir sur la croix à notre place. Il a pris la punition pour notre péché. Trois jours plus tard, il est ressuscité des morts, prouvant sa victoire sur le péché et la mort.
 
-Romans 10:9 says, "If you declare with your mouth, 'Jesus is Lord,' and believe in your heart that God raised him from the dead, you will be saved." By accepting this gift of salvation, you can have your sins forgiven and begin a new, eternal life in relationship with God. This is the good news.`
+Romains 10:9 dit : "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé." En acceptant ce don du salut, vous pouvez obtenir le pardon de vos péchés et commencer une nouvelle vie éternelle en relation avec Dieu. C'est la bonne nouvelle.`
   }
 ];

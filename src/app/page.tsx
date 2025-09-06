@@ -8,10 +8,10 @@ export default function Home() {
     <div className="bg-background">
       <section className="container mx-auto px-4 py-16 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-          Spiritual Refreshment for Zone C
+          Rafraîchissement Spirituel pour la Zone C
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
-          Explore these messages of hope, love, and new beginnings prepared for you.
+          Explorez ces messages d'espoir, d'amour et de nouveaux départs préparés pour vous.
         </p>
       </section>
 
@@ -30,7 +30,7 @@ export default function Home() {
                   <CardDescription>{tract.summary}</CardDescription>
                 </CardContent>
                 <div className="p-6 pt-0 text-accent flex items-center justify-center font-semibold">
-                  Read More
+                  Lire la suite
                   <ArrowRight className="ml-2 h-4 w-4 transform transition-transform group-hover:translate-x-1" />
                 </div>
               </Card>
