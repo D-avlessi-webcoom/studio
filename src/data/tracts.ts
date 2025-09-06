@@ -43,10 +43,10 @@ Jésus a déclaré dans Jean 8:12 : "Je suis la lumière du monde. Celui qui me 
 Suivre cette lumière signifie se détourner des ombres de la peur, du doute et du péché, et entrer dans l'éclat de Sa vérité et de Son amour. Laissez la Lumière du Monde illuminer votre cœur et votre esprit, vous guidant vers une vie de but et de paix.`
   },
   {
-    slug: 'bienvenue-dans-le-royaume',
-    title: 'Bienvenue dans le royaume',
+    slug: 'croitre-dans-ta-nouvelle-vie',
+    title: 'Croître dans ta nouvelle vie',
     icon: BookOpenCheck,
-    summary: 'Comprenez ce que signifie entrer dans le Royaume de Dieu et commencer une nouvelle vie.',
+    summary: 'Découvrez les étapes clés pour grandir dans votre nouvelle vie après avoir accepté Jésus.',
     content: `Mon cher ami, ma chère amie,
 Je suis très heureux que tu aies reçu Jésus-Christ comme ton Sauveur. C’est la meilleure décision de ta vie. Le Père, le Fils, le Saint-Esprit et les anges se réjouissent avec toi. Mais pour grandir dans cette nouvelle vie, voici sept choses importantes :
 
