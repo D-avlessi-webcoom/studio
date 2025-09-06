@@ -4,9 +4,9 @@ import Image from "next/image";
 export default function AboutPage() {
   return (
     <div className="container mx-auto max-w-4xl py-12 px-4">
-      <Card className="overflow-hidden shadow-lg">
-        <CardHeader className="text-center p-8 bg-primary/5">
-          <CardTitle className="font-headline text-4xl tracking-tight">À propos du Festival Zone C</CardTitle>
+      <Card className="overflow-hidden shadow-lg rounded-xl">
+        <CardHeader className="text-center p-8 bg-secondary/5">
+          <CardTitle className="font-headline text-5xl font-extrabold tracking-tight">À propos du Festival Zone C</CardTitle>
         </CardHeader>
         <CardContent className="p-8 space-y-6 text-lg text-foreground/80 leading-relaxed">
           <div className="relative w-full h-64 rounded-lg overflow-hidden border">

@@ -68,14 +68,14 @@ export default function TractActions({ title, content }: TractActionsProps) {
   };
 
   return (
-    <div className="flex flex-col sm:flex-row gap-4 pt-6 border-t mt-6">
-      <Button onClick={handleDownload} className="bg-accent hover:bg-accent/90 text-accent-foreground">
-        <Download className="mr-2 h-4 w-4" />
-        Télécharger le traité
-      </Button>
-      <Button variant="outline" onClick={handleShare}>
-        <Share2 className="mr-2 h-4 w-4" />
+    <div className="flex flex-col sm:flex-row gap-4 pt-8 border-t mt-8">
+      <Button onClick={handleShare} size="lg">
+        <Share2 className="mr-2 h-5 w-5" />
         Partager
+      </Button>
+      <Button onClick={handleDownload} variant="secondary" size="lg">
+        <Download className="mr-2 h-5 w-5" />
+        Télécharger
       </Button>
     </div>
   );

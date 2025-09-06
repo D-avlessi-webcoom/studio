@@ -2,12 +2,13 @@ import Link from 'next/link';
 import { tracts } from '@/data/tracts';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { ArrowRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
 export default function Home() {
   return (
     <div className="bg-background">
-      <section className="container mx-auto px-4 py-16 text-center">
-        <h1 className="font-headline text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
+      <section className="container mx-auto px-4 py-20 text-center">
+        <h1 className="font-headline text-5xl font-extrabold tracking-tight md:text-6xl lg:text-7xl">
           Rafraîchissement Spirituel pour la Zone C
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
@@ -19,19 +20,21 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {tracts.map((tract) => (
             <Link href={`/tracts/${tract.slug}`} key={tract.slug} className="group block">
-              <Card className="h-full flex flex-col hover:shadow-primary/20 hover:shadow-xl hover:-translate-y-2 border-2 border-transparent hover:border-primary transition-all duration-300">
-                <CardHeader className="items-center text-center">
-                  <div className="p-4 bg-primary/10 rounded-full mb-4 transition-colors duration-300">
-                    <tract.icon className="w-10 h-10 text-primary" />
+              <Card className="h-full flex flex-col bg-card hover:shadow-primary/10 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 rounded-xl overflow-hidden">
+                <CardHeader className="p-6">
+                  <div className="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-xl mb-4 transition-colors duration-300">
+                    <tract.icon className="w-8 h-8 text-primary" />
                   </div>
-                  <CardTitle className="font-headline">{tract.title}</CardTitle>
+                  <CardTitle className="font-headline text-2xl font-bold">{tract.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="flex-grow text-center">
-                  <CardDescription>{tract.summary}</CardDescription>
+                <CardContent className="flex-grow px-6 pb-6">
+                  <CardDescription className="text-base">{tract.summary}</CardDescription>
                 </CardContent>
-                <div className="p-6 pt-0 text-accent flex items-center justify-center font-semibold">
-                  Lire la suite
-                  <ArrowRight className="ml-2 h-4 w-4 transform transition-transform group-hover:translate-x-1" />
+                <div className="px-6 pb-6 mt-auto">
+                    <Button variant="secondary" className="w-full justify-between">
+                      Lire la suite
+                      <ArrowRight className="h-4 w-4 transform transition-transform group-hover:translate-x-1" />
+                    </Button>
                 </div>
               </Card>
             </Link>
